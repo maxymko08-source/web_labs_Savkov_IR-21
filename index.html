@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Farm Manager</title>
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="navbar-left">
+      <div class="brand">Farm Manager</div>
+      <nav class="nav-tabs">
+        <button id="tab-my-farms" class="tab-btn active">My Farms</button>
+        <button id="tab-create-farm" class="tab-btn">Create Farm</button>
+      </nav>
+    </div>
+
+    <div class="navbar-right">
+      <div class="search-box">
+        <input 
+          type="text" 
+          id="search-input" 
+          placeholder="Search by location..." 
+          autocomplete="off"
+        >
+        <button id="search-btn" class="btn btn-search">Search</button>
+        <button id="clear-btn" class="btn btn-clear">Clear</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout-container">
+    <aside class="sidebar">
+      <h2>Manage farms</h2>
+
+      <div class="sidebar-block">
+        <label for="sort-select">Sort by:</label>
+        <select id="sort-select" class="form-select">
+          <option value="none">No Sort</option>
+          <option value="animals-asc">Animals (Low to High)</option>
+          <option value="animals-desc">Animals (High to Low)</option>
+          <option value="fanPower-asc">Fan Power (Low to High)</option>
+          <option value="fanPower-desc">Fan Power (High to Low)</option>
+        </select>
+      </div>
+
+      <div class="sidebar-block count-block">
+        <p class="count-label">Count total amount of animals:</p>
+        <button id="count-btn" class="btn btn-count">Count</button>
+        <div class="total-row">
+          <span>Total animals:</span>
+          <span id="total-animals-display" class="total-number">0</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="content-area">
+      <section id="farms-view">
+        <div id="farms-grid" class="cards-grid">
+        </div>
+      </section>
+
+      <section id="form-view" class="form-section" style="display: none;">
+        <div class="form-card">
+          <h2 id="form-title">Create Farm</h2>
+          <form id="farm-form">
+            <input type="hidden" id="farm-id">
+
+            <div class="form-group">
+              <label for="farm-location">Farm Location *</label>
+              <input 
+                type="text" 
+                id="farm-location" 
+                placeholder="e.g. Kyiv Region" 
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="farm-animals">Number of Animals *</label>
+              <input 
+                type="number" 
+                id="farm-animals" 
+                placeholder="e.g. 150" 
+                min="0" 
+                required
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="farm-fan-power">Fan Power (W) *</label>
+              <input 
+                type="number" 
+                id="farm-fan-power" 
+                placeholder="e.g. 2000" 
+                min="0" 
+                required
+              >
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" id="submit-btn" class="btn btn-primary">
+                Save Farm
+              </button>
+              <button type="button" id="cancel-btn" class="btn btn-secondary">
+                Cancel
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./js/script.js"></script>
+</body>
+</html>
