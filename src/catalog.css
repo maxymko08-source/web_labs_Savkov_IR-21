@@ -1,0 +1,12 @@
+.catalog-page { padding-block: 40px; }
+.catalog-page h1 { color: #294d3d; }
+.filters { display: flex; flex-wrap: wrap; align-items: end; gap: 16px; padding: 20px; background: #eff4ee; border-radius: 12px; }
+.filters label { display: grid; gap: 8px; font-weight: 600; }
+.filters input, .filters select { padding: 10px; font: inherit; border: 1px solid #a9b7aa; border-radius: 5px; background: white; }
+.action { display: inline-block; padding: 11px 18px; background: #315840; color: white; border: 0; border-radius: 6px; font: inherit; cursor: pointer; }
+.hero-button { cursor: pointer; }
+.farm-card .details-button { width: fit-content; }
+.item-layout { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 36px; margin-top: 24px; }
+.item-layout svg { border-radius: 16px; }
+.back-link { text-decoration: underline; }
+@media (max-width: 680px) { .item-layout { grid-template-columns: 1fr; } }
