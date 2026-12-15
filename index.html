@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Управління Фермами (Lab 3 & 4)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Farm Manager</h1>
+        <nav>
+            <button id="nav-view">Перегляд ферм</button>
+            <button id="nav-create">Додати ферму</button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Секція перегляду (View Section) - Lab 3 -->
+        <section id="view-section">
+            <h2>Список ферм</h2>
+            <div class="controls">
+                <input type="text" id="search-input" placeholder="Пошук за локацією...">
+                <select id="sort-select">
+                    <option value="">Без сортування</option>
+                    <option value="animalsCount">За кількістю тварин</option>
+                    <option value="fanPower">За потужністю вентиляторів</option>
+                </select>
+            </div>
+            
+            <div class="stats">
+                <strong>Загальна кількість тварин: <span id="total-animals">0</span></strong>
+            </div>
+
+            <div id="farm-list" class="farm-grid">
+                <!-- Картки ферм будуть рендеритися тут через JS -->
+            </div>
+        </section>
+
+        <!-- Секція форми (Create/Edit Section) - Lab 4 -->
+        <section id="form-section" class="hidden">
+            <h2 id="form-title">Додати нову ферму</h2>
+            <!-- Валідація HTML (required, type="number", min="0") -->
+            <form id="farm-form">
+                <input type="hidden" id="farm-id">
+                
+                <div class="form-group">
+                    <label for="location">Локація (Location):</label>
+                    <input type="text" id="location" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="animalsCount">Кількість тварин (Animals Count):</label>
+                    <input type="number" id="animalsCount" required min="0">
+                </div>
+                
+                <div class="form-group">
+                    <label for="fanPower">Потужність вентиляторів у Вт (Fan Power):</label>
+                    <input type="number" id="fanPower" required min="0">
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" id="submit-btn" class="btn-primary">Зберегти</button>
+                    <button type="button" id="cancel-btn" class="btn-secondary">Скасувати</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <!-- Бонусне завдання: Кастомне модальне вікно замість alert() -->
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="modal-close">&times;</span>
+            <p id="modal-message">Повідомлення</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
