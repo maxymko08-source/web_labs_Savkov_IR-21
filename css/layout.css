@@ -1,0 +1,10 @@
+.app-main {
+    display: flex;
+    height: calc(100vh - 61px);
+}
+
+.content-section {
+    flex-grow: 1;
+    padding: 2rem;
+    overflow-y: auto;
+}

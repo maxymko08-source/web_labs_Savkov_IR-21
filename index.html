@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="app-header">
+        <div class="header-left">
+            <h1 class="logo">Farm Manager</h1>
+            <nav class="main-nav">
+                <button id="nav-view" class="active">My Farms</button>
+                <button id="nav-create">Create Farm</button>
+            </nav>
+        </div>
+        <div class="header-right search-container">
+            <input type="text" id="search-input" placeholder="Search by location...">
+            <button id="search-btn" class="btn-search">Search</button>
+            <button id="clear-btn" class="btn-clear">Clear</button>
+        </div>
+    </header>
+
+    <main class="app-main">
+        <aside class="sidebar">
+            <h2>Manage farms</h2>
+            <div class="sort-control">
+                <span>Sort by:</span>
+                <select id="sort-select" class="styled-select">
+                    <option value="">No Sort</option>
+                    <option value="animalsCount">Animals Count</option>
+                    <option value="fanPower">Fan Power</option>
+                </select>
+            </div>
+            
+            <hr>
+            
+            <div class="count-control">
+                <p><strong>Count total amount of animals:</strong></p>
+                <div style="text-align: center;">
+                    <button id="count-btn" class="btn-count">Count</button>
+                </div>
+                <div class="expenses-result">
+                    <span>Total animals:</span>
+                    <strong><span id="total-animals">0</span></strong>
+                </div>
+            </div>
+        </aside>
+
+        <section id="view-section" class="content-section">
+            <div id="farm-list" class="animal-grid">
+            </div>
+        </section>
+
+        <section id="form-section" class="content-section hidden">
+            <h2 id="form-title">Create Farm</h2>
+            <form id="farm-form" class="animal-form">
+                <input type="hidden" id="farm-id">
+                
+                <div class="form-group">
+                    <label for="location">Location:</label>
+                    <input type="text" id="location" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="animalsCount">Animals Count:</label>
+                    <input type="number" id="animalsCount" required min="0">
+                </div>
+                
+                <div class="form-group">
+                    <label for="fanPower">Fan Power (W):</label>
+                    <input type="number" id="fanPower" required min="0">
+                </div>
+                
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Save</button>
+                    <button type="button" id="cancel-btn" class="btn-secondary">Cancel</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content">
+            <span class="close-btn" id="modal-close">&times;</span>
+            <p id="modal-message">Message</p>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
