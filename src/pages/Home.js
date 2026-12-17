@@ -1,8 +1,8 @@
-import { getFarms, useFarmRequest } from './api/farms';
-import RequestStatus from './components/RequestStatus';
+import { getFarms, useFarmRequest } from '../api/farms';
+import RequestStatus from '../components/ui/RequestStatus';
 import { useState } from 'react';
-import Hero from './components/Hero';
-import FeaturedFarms from './components/FeaturedFarms';
+import Hero from '../components/home/Hero';
+import FeaturedFarms from '../components/farms/FeaturedFarms';
 
 export default function Home() {
   const [expanded, setExpanded] = useState(false);

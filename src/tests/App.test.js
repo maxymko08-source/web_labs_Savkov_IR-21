@@ -1,9 +1,9 @@
 ﻿import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { FarmApp } from './App';
+import { FarmApp } from '../App';
 
 import axios from 'axios';
-import farms from './data/farms.fixture';
+import farms from './fixtures/farms.fixture';
 
 jest.mock('axios', () => {
   const get = jest.fn();
