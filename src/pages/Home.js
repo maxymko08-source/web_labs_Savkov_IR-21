@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import Hero from './components/Hero';
-import FeaturedFarms from './components/FeaturedFarms';
+import Hero from '../components/home/Hero';
+import FeaturedFarms from '../components/farms/FeaturedFarms';
 
 export default function Home({ farms }) {
   const [expanded, setExpanded] = useState(false);

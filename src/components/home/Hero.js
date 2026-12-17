@@ -1,5 +1,5 @@
-import Button from './Button';
-import FarmIllustration from './FarmIllustration';
+import Button from '../ui/Button';
+import FarmIllustration from '../farms/FarmIllustration';
 
 export default function Hero({ expanded, onToggle }) {
   return (

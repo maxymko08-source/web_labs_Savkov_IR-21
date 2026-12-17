@@ -1,7 +1,7 @@
-import Button from './Button';
+import Button from '../ui/Button';
 import { Link } from 'react-router-dom';
-import Icon from './Icon';
-import SocialIcons from './SocialIcons';
+import Icon from '../ui/Icon';
+import SocialIcons from '../ui/SocialIcons';
 
 export default function Header() {
   return (

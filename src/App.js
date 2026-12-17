@@ -1,14 +1,14 @@
 import { useState } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
-import Header from './components/Header';
-import Navigation from './components/Navigation';
-import Footer from './components/Footer';
-import Home from './Home';
-import Catalog from './Catalog';
-import Item, { NotFound } from './Item';
+import Header from './components/layout/Header';
+import Navigation from './components/layout/Navigation';
+import Footer from './components/layout/Footer';
+import Home from './pages/Home';
+import Catalog from './pages/Catalog';
+import Item, { NotFound } from './pages/Item';
 import initialFarms from './data/farms';
-import './App.css';
-import './catalog.css';
+import './styles/App.css';
+import './styles/catalog.css';
 
 export function FarmApp() {
   const [farms] = useState(initialFarms);

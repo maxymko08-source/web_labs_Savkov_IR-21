@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router-dom';
-import FarmIllustration from './components/FarmIllustration';
+import FarmIllustration from '../components/farms/FarmIllustration';
 
 export function NotFound() {
   return <section className="container catalog-page">

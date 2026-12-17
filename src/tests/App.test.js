@@ -1,6 +1,6 @@
 ﻿import { fireEvent, render, screen } from '@testing-library/react';
 import { MemoryRouter } from 'react-router-dom';
-import { FarmApp } from './App';
+import { FarmApp } from '../App';
 
 function openPage(path) {
   render(<MemoryRouter initialEntries={[path]}><FarmApp /></MemoryRouter>);
