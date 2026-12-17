@@ -1,0 +1,9 @@
+@import "./normalize.min.css";
+
+@import "./global.css";
+
+@import "./header.css";
+@import "./hero.css";
+@import "./info.css";
+@import "./destinations.css";
+@import "./footer.css";

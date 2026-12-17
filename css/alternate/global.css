@@ -1,0 +1,63 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body, html {
+    overflow-x: hidden;
+    overflow-y: auto;
+    min-height: 100vh;
+}
+
+.container {
+    max-width: 1140px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+    box-sizing: border-box;
+}
+
+.button {
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 44px;
+    width: 132px;
+    border-radius: 8px;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.button--outline {
+    color: rgba(251, 143, 29, 1);
+    background-color: transparent;
+    border: 1px solid rgba(251, 143, 29, 1);
+}
+
+.button--outline:hover {
+    background-color: rgba(251, 143, 29, 1);
+    color: #ffffff;
+    transform: scale(1.05);
+}
+
+.button--primary {
+    color: #ffffff;
+    background-color: rgba(251, 143, 29, 1);
+    border: 1px solid rgba(251, 143, 29, 1);
+}
+
+.button--primary:hover {
+    background-color: rgba(230, 120, 10, 1);
+    border-color: rgba(230, 120, 10, 1);
+    transform: scale(1.05);
+}
+
+.finder__btn {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
