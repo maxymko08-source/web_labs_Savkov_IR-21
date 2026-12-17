@@ -1,5 +1,5 @@
 import { render, screen, within } from '@testing-library/react';
-import App from './App';
+import App from '../App';
 
 test('renders the reference Home structure using farm entities', () => {
   render(<App />);

@@ -1,5 +1,5 @@
-import Icon from './Icon';
-import SocialIcons from './SocialIcons';
+import Icon from '../ui/Icon';
+import SocialIcons from '../ui/SocialIcons';
 
 export default function Header() {
   return (

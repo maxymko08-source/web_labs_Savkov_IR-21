@@ -1,4 +1,4 @@
-import FarmIllustration from './FarmIllustration';
+import FarmIllustration from '../farms/FarmIllustration';
 
 export default function Hero() {
   return (

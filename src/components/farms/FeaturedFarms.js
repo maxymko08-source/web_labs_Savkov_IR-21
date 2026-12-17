@@ -1,4 +1,4 @@
-import farms from '../data/farms';
+import farms from '../../data/farms';
 import FarmCard from './FarmCard';
 
 export default function FeaturedFarms() {
