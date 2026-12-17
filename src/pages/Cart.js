@@ -1,10 +1,10 @@
 import { useDispatch, useSelector } from 'react-redux';
 import { Link } from 'react-router-dom';
-import { addToCart, decreaseQuantity, removeFromCart } from './redux/actions';
-import Button from './components/Button';
-import FarmIllustration from './components/FarmIllustration';
-import { formatPrice } from './price';
-import './cart.css';
+import { addToCart, decreaseQuantity, removeFromCart } from '../redux/actions';
+import Button from '../components/ui/Button';
+import FarmIllustration from '../components/farms/FarmIllustration';
+import { formatPrice } from '../utils/price';
+import '../styles/cart.css';
 
 export default function Cart() {
   const items = useSelector(state => state.cart);

@@ -1,15 +1,15 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { Provider } from 'react-redux';
 import { createAppStore } from './redux/store';
-import Cart from './Cart';
-import Header from './components/Header';
-import Navigation from './components/Navigation';
-import Footer from './components/Footer';
-import Home from './Home';
-import Catalog from './Catalog';
-import Item, { NotFound } from './Item';
-import './App.css';
-import './catalog.css';
+import Cart from './pages/Cart';
+import Header from './components/layout/Header';
+import Navigation from './components/layout/Navigation';
+import Footer from './components/layout/Footer';
+import Home from './pages/Home';
+import Catalog from './pages/Catalog';
+import Item, { NotFound } from './pages/Item';
+import './styles/App.css';
+import './styles/catalog.css';
 
 const store = createAppStore();
 

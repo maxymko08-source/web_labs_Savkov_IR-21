@@ -1,11 +1,11 @@
 import { useCallback } from 'react';
-import { getFarms, useFarmRequest } from './api/farms';
-import RequestStatus from './components/RequestStatus';
+import { getFarms, useFarmRequest } from '../api/farms';
+import RequestStatus from '../components/ui/RequestStatus';
 import { useSearchParams } from 'react-router-dom';
-import FarmCard from './components/FarmCard';
-import Select from './components/Select';
-import SearchBox from './components/SearchBox';
-import Button from './components/Button';
+import FarmCard from '../components/farms/FarmCard';
+import Select from '../components/ui/Select';
+import SearchBox from '../components/ui/SearchBox';
+import Button from '../components/ui/Button';
 
 export default function Catalog() {
   const [params, setParams] = useSearchParams();

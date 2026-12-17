@@ -1,12 +1,12 @@
 import { useDispatch, useSelector } from 'react-redux';
-import { addToCart } from './redux/actions';
-import { formatPrice } from './price';
-import Button from './components/Button';
+import { addToCart } from '../redux/actions';
+import { formatPrice } from '../utils/price';
+import Button from '../components/ui/Button';
 import { useCallback } from 'react';
-import { getFarm, useFarmRequest } from './api/farms';
-import RequestStatus from './components/RequestStatus';
+import { getFarm, useFarmRequest } from '../api/farms';
+import RequestStatus from '../components/ui/RequestStatus';
 import { Link, useParams } from 'react-router-dom';
-import FarmIllustration from './components/FarmIllustration';
+import FarmIllustration from '../components/farms/FarmIllustration';
 
 export function NotFound() {
   return <section className="container catalog-page">
